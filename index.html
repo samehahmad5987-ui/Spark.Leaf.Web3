@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MATCH ENERGY — Fuel Your Focus</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- NOISE OVERLAY -->
+  <div class="noise-overlay"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">M</span>
+        <span class="logo-text">MATCH<span class="logo-accent">.</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#products" class="nav-link">Products</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#cta" class="nav-link nav-cta">Buy Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-grid-lines"></div>
+    <div class="hero-scanline"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow reveal">
+        <span class="dot"></span> NEW DROP 2025 <span class="dot"></span>
+      </div>
+      <h1 class="hero-title reveal">
+        <span class="line">FUEL</span>
+        <span class="line accent-line">YOUR</span>
+        <span class="line">FOCUS</span>
+      </h1>
+      <p class="hero-sub reveal">
+        Maximum performance. Zero compromise.<br>
+        The energy drink engineered for those who play to win.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#products" class="btn btn-primary">Shop Now</a>
+        <a href="#about" class="btn btn-ghost">Learn More</a>
+      </div>
+
+      <div class="hero-stats reveal">
+        <div class="stat">
+          <span class="stat-num">200<span class="stat-unit">mg</span></span>
+          <span class="stat-label">Caffeine</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">0<span class="stat-unit">g</span></span>
+          <span class="stat-label">Sugar</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">6<span class="stat-unit">h</span></span>
+          <span class="stat-label">Peak Focus</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-can-wrap reveal-right">
+      <div class="hero-glow-ring"></div>
+      <div class="hero-can-mockup">
+        <div class="can can-hero">
+          <div class="can-label">
+            <div class="can-brand">MATCH</div>
+            <div class="can-flavor">ORIGINAL</div>
+            <div class="can-bolt">⚡</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-particles" id="heroParticles"></div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ TICKER ═══════════════════════════ -->
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span>FUEL YOUR FOCUS</span><span class="sep">✦</span>
+      <span>ZERO SUGAR</span><span class="sep">✦</span>
+      <span>MAXIMUM ENERGY</span><span class="sep">✦</span>
+      <span>ENGINEERED TO WIN</span><span class="sep">✦</span>
+      <span>FUEL YOUR FOCUS</span><span class="sep">✦</span>
+      <span>ZERO SUGAR</span><span class="sep">✦</span>
+      <span>MAXIMUM ENERGY</span><span class="sep">✦</span>
+      <span>ENGINEERED TO WIN</span><span class="sep">✦</span>
+      <span>FUEL YOUR FOCUS</span><span class="sep">✦</span>
+      <span>ZERO SUGAR</span><span class="sep">✦</span>
+      <span>MAXIMUM ENERGY</span><span class="sep">✦</span>
+      <span>ENGINEERED TO WIN</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════ PRODUCTS ═══════════════════════════ -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow reveal-up">THE LINEUP</p>
+        <h2 class="section-title reveal-up">Choose Your<br><span class="accent">Weapon</span></h2>
+      </div>
+
+      <div class="product-grid">
+
+        <div class="product-card reveal-up" data-delay="0">
+          <div class="card-glow glow-green"></div>
+          <div class="card-badge">BESTSELLER</div>
+          <div class="can-display">
+            <div class="can can-green">
+              <div class="can-label">
+                <div class="can-brand">MATCH</div>
+                <div class="can-flavor-name">ORIGINAL</div>
+                <div class="can-kcal">10 KCAL</div>
+              </div>
+              <div class="can-shine"></div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3 class="product-name">Original Surge</h3>
+            <p class="product-desc">The classic that started it all. Clean citrus hit, zero sugar, full power. Built for everyday domination.</p>
+            <div class="product-tags">
+              <span class="tag">Citrus</span>
+              <span class="tag">200mg Caffeine</span>
+              <span class="tag">Zero Sugar</span>
+            </div>
+            <div class="card-footer">
+              <span class="price">$3.49</span>
+              <a href="#cta" class="btn btn-sm btn-primary">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card product-card--featured reveal-up" data-delay="100">
+          <div class="card-glow glow-blue"></div>
+          <div class="card-badge badge-hot">NEW</div>
+          <div class="can-display">
+            <div class="can can-blue">
+              <div class="can-label">
+                <div class="can-brand">MATCH</div>
+                <div class="can-flavor-name">ICE</div>
+                <div class="can-kcal">5 KCAL</div>
+              </div>
+              <div class="can-shine"></div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3 class="product-name">Arctic Ice</h3>
+            <p class="product-desc">Glacier-cold rush. Arctic mint meets blue raspberry for the ultimate focus freeze. Ice-cold clarity in every sip.</p>
+            <div class="product-tags">
+              <span class="tag">Arctic Mint</span>
+              <span class="tag">200mg Caffeine</span>
+              <span class="tag">5 Cals</span>
+            </div>
+            <div class="card-footer">
+              <span class="price">$3.49</span>
+              <a href="#cta" class="btn btn-sm btn-primary">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card reveal-up" data-delay="200">
+          <div class="card-glow glow-red"></div>
+          <div class="card-badge badge-limited">LIMITED</div>
+          <div class="can-display">
+            <div class="can can-red">
+              <div class="can-label">
+                <div class="can-brand">MATCH</div>
+                <div class="can-flavor-name">BLAZE</div>
+                <div class="can-kcal">10 KCAL</div>
+              </div>
+              <div class="can-shine"></div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3 class="product-name">Inferno Blaze</h3>
+            <p class="product-desc">Tropical heat ignites. Passion fruit meets dragon fruit in a surge that burns clean and long. For the relentless.</p>
+            <div class="product-tags">
+              <span class="tag">Tropical</span>
+              <span class="tag">200mg Caffeine</span>
+              <span class="tag">Limited Run</span>
+            </div>
+            <div class="card-footer">
+              <span class="price">$3.99</span>
+              <a href="#cta" class="btn btn-sm btn-primary">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+  <section class="about" id="about">
+    <div class="about-bg-text">MATCH</div>
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <p class="section-eyebrow reveal-up">THE SCIENCE</p>
+          <h2 class="section-title reveal-up">Built for<br><span class="accent">Peak Performance</span></h2>
+          <p class="about-body reveal-up">
+            Match Energy isn't just a drink — it's a precision-engineered formula. Every ingredient is chosen for maximum cognitive and physical output. No fillers. No crashes. No excuses.
+          </p>
+          <a href="#cta" class="btn btn-primary reveal-up">Join the Movement</a>
+        </div>
+        <div class="about-pillars">
+          <div class="pillar reveal-up" data-delay="0">
+            <div class="pillar-icon">⚡</div>
+            <h3 class="pillar-title">Instant Energy</h3>
+            <p class="pillar-desc">200mg natural caffeine hits in under 15 minutes. No jitters, no crash — just clean, controlled power output.</p>
+            <div class="pillar-bar"><div class="pillar-fill" data-width="95"></div></div>
+          </div>
+          <div class="pillar reveal-up" data-delay="150">
+            <div class="pillar-icon">🧠</div>
+            <h3 class="pillar-title">Laser Focus</h3>
+            <p class="pillar-desc">L-Theanine and B-vitamins sharpen cognition without anxiety. Stay locked in when it matters most.</p>
+            <div class="pillar-bar"><div class="pillar-fill" data-width="90"></div></div>
+          </div>
+          <div class="pillar reveal-up" data-delay="300">
+            <div class="pillar-icon">🏆</div>
+            <h3 class="pillar-title">Endurance Mode</h3>
+            <p class="pillar-desc">Beta-alanine and electrolytes keep you performing at peak for up to 6 hours. Built for the long game.</p>
+            <div class="pillar-bar"><div class="pillar-fill" data-width="88"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ REVIEWS ═══════════════════════════ -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow reveal-up">REAL TALK</p>
+        <h2 class="section-title reveal-up">The People<br><span class="accent">Have Spoken</span></h2>
+      </div>
+
+      <div class="reviews-grid">
+
+        <div class="review-card reveal-up" data-delay="0">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"I swapped my morning coffee for Match Original and never looked back. Cleaner energy, no crash at 2pm. This stuff is elite."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">JK</div>
+            <div>
+              <div class="reviewer-name">Jordan K.</div>
+              <div class="reviewer-role">Pro Gamer / Streamer</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card review-card--large reveal-up" data-delay="100">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Arctic Ice is hands down the best energy drink I've ever had. It tastes incredible AND I can actually feel the focus kick in during training. 10/10, no notes."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">SM</div>
+            <div>
+              <div class="reviewer-name">Sofia M.</div>
+              <div class="reviewer-role">Competitive Athlete</div>
+            </div>
+          </div>
+          <div class="review-highlight">EDITOR'S PICK</div>
+        </div>
+
+        <div class="review-card reveal-up" data-delay="200">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Match Inferno is unlike anything else. I was skeptical of the hype but the focus is REAL. Been grinding 12 hour days with zero burnout."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">TW</div>
+            <div>
+              <div class="reviewer-name">Tyler W.</div>
+              <div class="reviewer-role">Startup Founder</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card reveal-up" data-delay="0">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Zero sugar, great taste, massive energy. The trifecta I've been searching for. Match is my pre-workout now."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">AL</div>
+            <div>
+              <div class="reviewer-name">Aisha L.</div>
+              <div class="reviewer-role">CrossFit Coach</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card reveal-up" data-delay="100">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Replaced everything. Red Bull, Prime, Monster — all gone. Match hits different and I can actually feel my brain working. Obsessed."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">RC</div>
+            <div>
+              <div class="reviewer-name">Ryan C.</div>
+              <div class="reviewer-role">Content Creator</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="review-stats reveal-up">
+        <div class="rstat"><span class="rstat-num">4.9</span><span class="rstat-label">Avg Rating</span></div>
+        <div class="rstat"><span class="rstat-num">50K+</span><span class="rstat-label">Reviews</span></div>
+        <div class="rstat"><span class="rstat-num">98%</span><span class="rstat-label">Would Recommend</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CTA ═══════════════════════════ -->
+  <section class="cta-section" id="cta">
+    <div class="cta-bg-glow"></div>
+    <div class="container">
+      <div class="cta-inner">
+        <p class="section-eyebrow reveal-up">READY?</p>
+        <h2 class="cta-title reveal-up">
+          Join the Movement.<br>Dominate Every Day.
+        </h2>
+        <p class="cta-sub reveal-up">
+          Free shipping on orders over $30. Subscribe and save 20%.
+        </p>
+        <div class="cta-actions reveal-up">
+          <a href="#products" class="btn btn-primary btn-xl">Buy Now</a>
+          <a href="#products" class="btn btn-ghost btn-xl">Try a Sample Pack</a>
+        </div>
+        <div class="cta-email reveal-up">
+          <input type="email" placeholder="Enter your email for early drops" class="email-input" />
+          <button class="btn btn-primary email-btn">Subscribe</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-mark">M</span>
+            <span class="logo-text">MATCH<span class="logo-accent">.</span></span>
+          </a>
+          <p class="footer-tagline">Fuel Your Focus.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.19 8.19 0 0 0 4.79 1.53V6.77a4.85 4.85 0 0 1-1.02-.08z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter/X">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="#">Original Surge</a></li>
+            <li><a href="#">Arctic Ice</a></li>
+            <li><a href="#">Inferno Blaze</a></li>
+            <li><a href="#">Sample Pack</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Match</a></li>
+            <li><a href="#">The Science</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press Kit</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Match Energy Co. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
